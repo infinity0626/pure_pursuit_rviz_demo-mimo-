@@ -1,0 +1,10 @@
+source;share/pure_pursuit_rviz_demo/hook/path.dsv
+source;share/pure_pursuit_rviz_demo/hook/path.sh
+source;share/pure_pursuit_rviz_demo/hook/pythonpath.dsv
+source;share/pure_pursuit_rviz_demo/hook/pythonpath.sh
+source;share/pure_pursuit_rviz_demo/hook/pythonscriptspath.dsv
+source;share/pure_pursuit_rviz_demo/hook/pythonscriptspath.sh
+source;share/pure_pursuit_rviz_demo/hook/ament_prefix_path.dsv
+source;share/pure_pursuit_rviz_demo/hook/ament_prefix_path.sh
+source;../../build/pure_pursuit_rviz_demo/share/pure_pursuit_rviz_demo/hook/pythonpath_develop.dsv
+source;../../build/pure_pursuit_rviz_demo/share/pure_pursuit_rviz_demo/hook/pythonpath_develop.sh

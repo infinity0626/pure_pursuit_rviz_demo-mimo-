@@ -1,0 +1,30 @@
+running develop
+running egg_info
+creating pure_pursuit_rviz_demo.egg-info
+writing pure_pursuit_rviz_demo.egg-info/PKG-INFO
+writing dependency_links to pure_pursuit_rviz_demo.egg-info/dependency_links.txt
+writing entry points to pure_pursuit_rviz_demo.egg-info/entry_points.txt
+writing requirements to pure_pursuit_rviz_demo.egg-info/requires.txt
+writing top-level names to pure_pursuit_rviz_demo.egg-info/top_level.txt
+writing manifest file 'pure_pursuit_rviz_demo.egg-info/SOURCES.txt'
+reading manifest file 'pure_pursuit_rviz_demo.egg-info/SOURCES.txt'
+writing manifest file 'pure_pursuit_rviz_demo.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/infinity/pure_pursuit_rviz_demo/install/pure_pursuit_rviz_demo/lib/python3.12/site-packages/pure-pursuit-rviz-demo.egg-link (link to .)
+Installing path_publisher script to /home/infinity/pure_pursuit_rviz_demo/install/pure_pursuit_rviz_demo/bin
+Installing pure_pursuit_controller script to /home/infinity/pure_pursuit_rviz_demo/install/pure_pursuit_rviz_demo/bin
+Installing virtual_robot script to /home/infinity/pure_pursuit_rviz_demo/install/pure_pursuit_rviz_demo/bin
+
+Installed /home/infinity/pure_pursuit_rviz_demo/build/pure_pursuit_rviz_demo
+running symlink_data
+creating /home/infinity/pure_pursuit_rviz_demo/install/pure_pursuit_rviz_demo/share/ament_index
+creating /home/infinity/pure_pursuit_rviz_demo/install/pure_pursuit_rviz_demo/share/ament_index/resource_index
+creating /home/infinity/pure_pursuit_rviz_demo/install/pure_pursuit_rviz_demo/share/ament_index/resource_index/packages
+symbolically linking /home/infinity/pure_pursuit_rviz_demo/build/pure_pursuit_rviz_demo/resource/pure_pursuit_rviz_demo -> /home/infinity/pure_pursuit_rviz_demo/install/pure_pursuit_rviz_demo/share/ament_index/resource_index/packages
+symbolically linking /home/infinity/pure_pursuit_rviz_demo/build/pure_pursuit_rviz_demo/package.xml -> /home/infinity/pure_pursuit_rviz_demo/install/pure_pursuit_rviz_demo/share/pure_pursuit_rviz_demo
+creating /home/infinity/pure_pursuit_rviz_demo/install/pure_pursuit_rviz_demo/share/pure_pursuit_rviz_demo/launch
+symbolically linking /home/infinity/pure_pursuit_rviz_demo/build/pure_pursuit_rviz_demo/launch/demo.launch.py -> /home/infinity/pure_pursuit_rviz_demo/install/pure_pursuit_rviz_demo/share/pure_pursuit_rviz_demo/launch
+creating /home/infinity/pure_pursuit_rviz_demo/install/pure_pursuit_rviz_demo/share/pure_pursuit_rviz_demo/urdf
+symbolically linking /home/infinity/pure_pursuit_rviz_demo/build/pure_pursuit_rviz_demo/urdf/simple_car.urdf -> /home/infinity/pure_pursuit_rviz_demo/install/pure_pursuit_rviz_demo/share/pure_pursuit_rviz_demo/urdf
+creating /home/infinity/pure_pursuit_rviz_demo/install/pure_pursuit_rviz_demo/share/pure_pursuit_rviz_demo/rviz
+symbolically linking /home/infinity/pure_pursuit_rviz_demo/build/pure_pursuit_rviz_demo/rviz/pure_pursuit_demo.rviz -> /home/infinity/pure_pursuit_rviz_demo/install/pure_pursuit_rviz_demo/share/pure_pursuit_rviz_demo/rviz

@@ -1,0 +1,4 @@
+[console_scripts]
+path_publisher = pure_pursuit_rviz_demo.path_publisher:main
+pure_pursuit_controller = pure_pursuit_rviz_demo.pure_pursuit_controller:main
+virtual_robot = pure_pursuit_rviz_demo.virtual_robot:main

@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: pure-pursuit-rviz-demo
+Version: 0.0.1
+Summary: Pure Pursuit virtual car path tracking demo in RViz2
+Maintainer: user
+Maintainer-email: user@todo.todo
+License: Apache-2.0
